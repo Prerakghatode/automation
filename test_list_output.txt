@@ -1,0 +1,23 @@
+Listing tests:
+  [setup] › auth.setup.ts:7:6 › authenticate
+  [chromium] › debug_iframes.spec.ts:3:5 › Debug Iframes
+  [chromium] › example.spec.ts:3:5 › has title
+  [chromium] › example.spec.ts:10:5 › get started link
+  [chromium] › Exc_Create.spec.ts:7:5 › Scenario: Exc_Create - Exchange Return Creation
+  [chromium] › Guidance_Session.spec.ts:3:5 › Scenario: Manual Guidance Session
+  [chromium] › Order_Create_Web.spec.ts:14:5 › Scenario: Order_Create_Web - Storefront Order Creation
+  [chromium] › Record_Manual_Session.spec.ts:4:5 › Manual Recording Session - AfterShip Returns
+  [chromium] › Record_Scenario.spec.ts:4:5 › Manual Recording Session
+  [chromium] › Record_User_Scenario.spec.ts:10:5 › Manual Recording Session
+  [chromium] › recorded-flow.spec.ts:7:5 › test
+  [chromium] › Recording_Session.spec.ts:3:5 › Recording Session
+  [chromium] › return_auth_check.spec.ts:4:5 › Check Session Storage
+  [chromium] › Return_Create_EXC.spec.ts:7:5 › Scenario: Return_Create_EXC
+  [chromium] › Return_NoRestock_OPM.spec.ts:6:5 › Scenario: Return_NoRestock_OPM
+  [chromium] › Return_Restock_OPM.spec.ts:6:5 › Scenario: Return_Restock_OPM
+  [chromium] › seed.spec.ts:3:5 › seed
+  [chromium] › verify-session.spec.ts:3:5 › open Shopify orders page
+  [chromium] › Warranty_Approve.spec.ts:6:5 › Scenario: Warranty_Approve
+  [chromium] › Warranty_Create.spec.ts:8:5 › Scenario: Warranty_Create
+  [chromium] › Warranty_With_Order.spec.ts:7:5 › Scenario: Warranty_With_Order
+Total: 21 tests in 20 files
